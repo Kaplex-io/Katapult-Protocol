@@ -1,0 +1,27 @@
+{
+  "name": "katapult-bot",
+  "version": "0.1.0",
+  "description": "Katapult — Solana token voting & launch platform",
+  "main": "bot/index.js",
+  "scripts": {
+    "start": "node bot/index.js",
+    "dev": "node --watch bot/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.81.0",
+    "@google/generative-ai": "^0.24.1",
+    "@solana/web3.js": "^1.98.4",
+    "@supabase/supabase-js": "^2.49.0",
+    "canvas": "^3.2.2",
+    "discord.js": "^14.26.3",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.16.0",
+    "express": "^5.2.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "sharp": "^0.34.5",
+    "utf-8-validate": "^6.0.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

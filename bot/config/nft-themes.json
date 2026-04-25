@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "premium_pfp",
+    "label": "Premium PFP",
+    "vibe_prefix": "Premium social-media profile picture energy. Iconic, polished, instantly readable at small sizes. Confident and expressive composition.",
+    "vibe_suffix": "Maintain a clean, premium PFP feel.",
+    "tone_tags": ["clean", "iconic", "premium"]
+  },
+  {
+    "slug": "bored_apes_vibe",
+    "label": "Bored Apes Vibe",
+    "vibe_prefix": "Bored, unimpressed, deadpan expression energy. Hip-hop streetwear accessories, gold chains, premium status symbols. Urban grit atmosphere. Cool, exclusive, high-end NFT culture vibe.",
+    "vibe_suffix": "Bored expression and streetwear energy throughout.",
+    "tone_tags": ["bored", "streetwear", "luxe"]
+  },
+  {
+    "slug": "rock_star",
+    "label": "Rock Star",
+    "vibe_prefix": "Rebellious rock-and-roll energy. Concert-poster swagger, leather and metal accessories, edgy attitude. Stage-light atmosphere. Loud, defiant, raw energy.",
+    "vibe_suffix": "Rock-and-roll attitude throughout.",
+    "tone_tags": ["rebellious", "rock", "edgy"]
+  },
+  {
+    "slug": "chibi_collector",
+    "label": "Chibi Collector",
+    "vibe_prefix": "Adorable, collectible-toy energy. Cute oversized features, soft pastel mood, soulful eyes, squeezable charm. Toy-store atmosphere.",
+    "vibe_suffix": "Cute collectible toy charm throughout.",
+    "tone_tags": ["cute", "collectible", "soft"]
+  },
+  {
+    "slug": "arcade_punk",
+    "label": "Arcade Punk",
+    "vibe_prefix": "Retro arcade game energy. Neon glow accessories, CRT atmosphere, 80s-90s gaming nostalgia. Nostalgic, electric, pixel-era cool.",
+    "vibe_suffix": "Retro arcade energy throughout.",
+    "tone_tags": ["retro", "arcade", "neon"]
+  },
+  {
+    "slug": "anime_protagonist",
+    "label": "Anime Protagonist",
+    "vibe_prefix": "Anime key-visual energy. Dramatic dynamic poses (within reference pose), expressive emotion, premium-anime polish. Cinematic, emotional, hero-moment atmosphere.",
+    "vibe_suffix": "Anime hero-moment energy throughout.",
+    "tone_tags": ["anime", "dramatic", "emotional"]
+  },
+  {
+    "slug": "minimal_lux",
+    "label": "Minimal Lux",
+    "vibe_prefix": "Minimalist luxury brand energy. Restrained color palette mood, geometric accessory simplicity, premium negative space. Quiet, sophisticated, exclusive.",
+    "vibe_suffix": "Minimal luxury feel throughout.",
+    "tone_tags": ["minimal", "luxury", "geometric"]
+  },
+  {
+    "slug": "y2k_dream",
+    "label": "Y2K Dream",
+    "vibe_prefix": "Y2K aesthetic energy. Holographic and chrome accessories, pastel-rainbow mood, sparkle and shimmer atmosphere. Dreamy, nostalgic, early-2000s digital cool.",
+    "vibe_suffix": "Y2K dreamy mood throughout.",
+    "tone_tags": ["y2k", "dreamy", "nostalgic"]
+  }
+]
